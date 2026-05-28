@@ -1,0 +1,41 @@
+Phase 00 : Pre-requisites
+Phase 01 : Master Data Management
+	Country
+	State
+	City
+	User Type
+	Platform Type
+	Content Type
+	Post Type
+Phase 02 : User Management
+	User
+Phase 03 : Platform Content Management
+	Post Content Type
+	Platform Post Content Type
+	User Platform Type
+
+
+
+Explanation
+------------
+
+Phase 00 designed for Pre-requisites.
+Phase 01 designed for Master Data Management.	
+which includes the independent tables as master data to manage.
+or we can say static data or tables for now.
+Phase 02 : User Management
+which includes only user table  Because we are designing system to manage social media & therefore we need users first
+we will see User roles & permissions afterwards.. & the reason is to design system easily smoothly
+Phase 03 : Platform Content Management
+to manage social media obviously we need platform, post & content but there are various types & this variety of platform, post & content.. 
+	we will store as a independent table in the 1st phase.
+Now we has connections to manage like 
+	platforms & their post types
+	post & their content types
+	user & their social medias etc...
+& therefore we have this phase 03 as Platform Content Management
+
+
+
+
+
